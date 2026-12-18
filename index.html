@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alex Morgan, web developer and designer.">
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Alex<span>Morgan</span></a>
+
+      <!-- Navigation -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Alex Morgan</h1>
+        <p class="tagline">Web developer &amp; designer building clean, accessible, fast websites.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-photo" aria-hidden="true">AM</div>
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I'm a front-end developer with a passion for turning ideas into
+            simple, beautiful and functional web experiences. I enjoy working
+            at the intersection of design and code.
+          </p>
+          <p>
+            When I'm not coding, you'll find me sketching interface ideas,
+            reading about typography, or hiking local trails.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb thumb-1"></div>
+            <div class="project-body">
+              <h3>Weather Dashboard</h3>
+              <p>A responsive app showing live forecasts with clean data visualizations.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <a href="#" class="project-link">View project &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb thumb-2"></div>
+            <div class="project-body">
+              <h3>E-commerce Landing Page</h3>
+              <p>A conversion-focused landing page for a small coffee roastery.</p>
+              <ul class="tags"><li>HTML</li><li>Sass</li><li>Figma</li></ul>
+              <a href="#" class="project-link">View project &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb thumb-3"></div>
+            <div class="project-body">
+              <h3>Task Manager</h3>
+              <p>A minimal to-do app with drag-and-drop and local storage.</p>
+              <ul class="tags"><li>React</li><li>CSS Grid</li></ul>
+              <a href="#" class="project-link">View project &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <ul class="skills-list">
+          <li>HTML5</li>
+          <li>CSS3 / Sass</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Responsive Design</li>
+          <li>Accessibility</li>
+          <li>Git &amp; GitHub</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <h2 class="section-title">Contact</h2>
+        <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+      <ul class="social-links">
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="mailto:hello@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
